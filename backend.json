@@ -1,0 +1,18 @@
+
+{
+  "collections": {
+    "messages": {
+      "data": "messages.json",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "email": { "type": "string" },
+          "message": { "type": "string" },
+          "createdAt": { "type": "string" }
+        },
+        "required": ["name", "email", "message", "createdAt"]
+      }
+    }
+  }
+}
