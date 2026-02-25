@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "profile",
+      "description": "Carl Japhet Profile Photo",
+      "imageUrl": "https://images.unsplash.com/photo-1769867415469-96d76e575f8f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYW4lMjBzdHVkZW50JTIwY29tcHV0ZXJ8ZW58MHx8fHwxNzcyMDEzNjkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man student computer"
+    }
+  ]
 }
